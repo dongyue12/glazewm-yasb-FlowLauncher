@@ -1,0 +1,2 @@
+[2m2026-07-01T08:57:35.353654Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'zebar'. Make sure the program exists and is accessible from your shell. Error: 操作已被用户取消。 (0x800704C7)
+[2m2026-07-01T09:04:52.324372Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for '"C:\Users\dy\AppData\Local\FlowLauncher\Flow.Launcher.exe"': command doesn't have an ending `"`.
